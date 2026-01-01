@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Result</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .result-card { margin-top: 50px; padding: 40px; border-radius: 12px; text-align: center; }
+    .real { background: #d4edda; color: #155724; }
+    .fake { background: #f8d7da; color: #721c24; }
+    .btn-home { margin-top: 20px; border-radius: 30px; padding: 10px 25px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    {% if prediction == 'Real News' %}
+      <div class="result-card real">
+        <h2>✅ Real News</h2>
+        <p>This looks authentic.</p>
+      </div>
+    {% else %}
+      <div class="result-card fake">
+        <h2>❌ Fake News</h2>
+        <p>This seems misleading.</p>
+      </div>
+    {% endif %}
+
+    <!-- Back to Home Button -->
+    <div class="text-center">
+      <a href="/" class="btn btn-primary btn-home">⬅ Back to Detector</a>
+    </div>
+  </div>
+</body>
+</html>
